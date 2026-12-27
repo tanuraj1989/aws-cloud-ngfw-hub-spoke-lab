@@ -257,16 +257,10 @@ More detail, including every problem I hit and the fix, is in the
 
 ## Cost
 
-The whole lab cost **US$6.44** in AWS usage over about three days of building and testing (AWS Cost Explorer), mostly
+The whole lab cost **US$6.44** in AWS usage over about two days of building and testing (AWS Cost Explorer), mostly
 Transit Gateway attachments, the VPN connection, the NAT gateway and public IPv4 addresses. Account credits covered all of
 it. Cloud NGFW ran on its 30-day free trial. Everything was deleted afterwards.
 
-## Lab vs production
 
-The lab uses one AZ, one VPN tunnel with static routing, applications set to *any*, no decryption and a local rulestack.
-A production build would add endpoints in two or three AZs, Direct Connect with BGP and VPN backup, App-ID-specific rules,
-decryption, central management (Panorama or Strata Cloud Manager), Terraform with code review, and a SIEM.
-
-## Author
 
 Built by Tanuraj Saha.
