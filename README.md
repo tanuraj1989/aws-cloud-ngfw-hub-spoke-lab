@@ -27,7 +27,7 @@ and the Cloud NGFW console, tested end to end, then torn down. I built this lab 
 - [All flows and test results](#all-flows-and-test-results)
 - [Security policy](#security-policy)
 - [Lessons learned](#lessons-learned)
-- [Walkthrough, Terraform and repository layout](#walkthrough-terraform-and-repository-layout)
+- [Walkthrough, Terraform and repository layout](#walkthrough-and-repository-layout)
 
 ## Topology
 
