@@ -703,7 +703,7 @@ console: it would not delete after I had cancelled the subscription, and it cost
 
 The next day I checked Billing and Cost Explorer to make sure nothing from the lab was still running.
 
-**Total cost: US$6.44** in AWS usage for the whole lab, over about three days of building and testing (AWS Cost Explorer,
+**Total cost: US$6.44** in AWS usage for the whole lab, over about two days days of building and testing (AWS Cost Explorer,
 December 2026). Most of it was VPC charges, that is the Transit Gateway attachments, the VPN connection, the NAT gateway
 and public IPv4 addresses, followed by the load balancer and EC2. My account credits covered all of it, so nothing was
 charged to my card. Cloud NGFW itself ran on its 30-day free trial.
