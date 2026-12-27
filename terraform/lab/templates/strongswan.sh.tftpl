@@ -1,0 +1,37 @@
+#!/bin/bash
+# Rendered by Terraform into vpn-gw's user data. It holds the tunnel PSK.
+set -eu
+
+# The Elastic IP is attached a few seconds after boot: wait until apt can reach the internet.
+until apt-get update -y; do sleep 10; done
+DEBIAN_FRONTEND=noninteractive apt-get install -y strongswan
+
+cat > /etc/ipsec.conf <<'CONF'
+config setup
+    charondebug="ike 1, knl 1"
+
+conn aws-tunnel1
+    auto=start
+    type=tunnel
+    keyexchange=ikev2
+    authby=secret
+    left=%defaultroute
+    leftid=${cgw_ip}
+    leftsubnet=172.16.0.0/16
+    right=${tunnel1_ip}
+    rightsubnet=10.0.0.0/8
+    ike=aes256-sha256-modp2048!
+    esp=aes256-sha256-modp2048!
+    ikelifetime=8h
+    lifetime=1h
+    dpddelay=10s
+    dpdtimeout=30s
+    dpdaction=restart
+CONF
+
+cat > /etc/ipsec.secrets <<'SECRETS'
+${cgw_ip} ${tunnel1_ip} : PSK "${tunnel1_psk}"
+SECRETS
+chmod 600 /etc/ipsec.secrets
+
+ipsec restart

@@ -1,0 +1,5 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is git-ignored.
+region          = "eu-north-1"
+ngfw_role_arn   = "arn:aws:iam::<account-id>:role/cloudngfw-terraform"
+my_ip_cidr      = "<your-public-ip>/32"
+public_key_path = "~/.ssh/lab-key.pub"
