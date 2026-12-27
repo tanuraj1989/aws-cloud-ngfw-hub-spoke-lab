@@ -11,7 +11,7 @@ which AWS requires in two (eu-north-1a and eu-north-1b).
 
 ## Contents
 
-0. [Before you start](#0-before-you-start)
+0. [Before start](#0-before-you-start)
 1. [VPCs, subnets and internet gateways](#1-vpcs-subnets-and-internet-gateways)
 2. [Transit Gateway and its route tables](#2-transit-gateway-and-its-route-tables)
 3. [VPC route tables](#3-vpc-route-tables)
@@ -56,13 +56,13 @@ web-vpc and app-vpc have **no internet gateway**. Their only way out is through 
 
 ---
 
-## 0. Before you start
+## 0. Before start
 
-**Budget alert.** **No screenshot.**
+**Budget alert.** 
 Billing and Cost Management → Budgets → Create budget → Cost budget → $10 per month → email alert. This lab costs a few
 dollars per day while it runs, so the alert is a safety net.
 
-**Account plan.** **No screenshot.**
+**Account plan.** 
 On the AWS Free plan, AWS Marketplace subscriptions are blocked, and Cloud NGFW is sold through Marketplace. Upgrade the
 account to the Paid plan first: on a Free plan account the console shows an *Upgrade plan* option (Billing and Cost Management). Existing credits stay on
 the account.
