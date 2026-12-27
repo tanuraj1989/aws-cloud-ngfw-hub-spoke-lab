@@ -2,8 +2,7 @@
 
 Hands-on lab: a hub-and-spoke network on AWS where **one Palo Alto Networks Cloud NGFW** inspects every flow between the
 internet, the application VPCs and a simulated on-prem site connected over IPsec. Built from scratch in the AWS console
-and the Cloud NGFW console, tested end to end, then torn down. The same lab is also written as
-[Terraform](terraform/README.md).
+and the Cloud NGFW console, tested end to end, then torn down. I built this lab manually in the AWS console on purpose. The same setup can be deployed with Terraform, but I wanted to understand each component and how the pieces connect before automating it.
 
 ![Topology](diagrams/topology.png)
 
