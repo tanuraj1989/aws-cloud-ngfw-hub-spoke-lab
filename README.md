@@ -228,12 +228,9 @@ I could not have learned from a rack.
 More detail, including every problem I hit and the fix, is in the
 [walkthrough](docs/WALKTHROUGH.md#18-troubleshooting-and-lessons-learned).
 
-## Walkthrough, Terraform and repository layout
+## Walkthrough and repository layout
 
 - **[docs/WALKTHROUGH.md](docs/WALKTHROUGH.md):** the console build step by step, with screenshots and console paths.
-- **[terraform/](terraform/README.md):** the same lab as code; `terraform apply` builds about 110 resources and
-  `terraform destroy` removes them in dependency order.
-
 ```
 .
 ├── README.md
